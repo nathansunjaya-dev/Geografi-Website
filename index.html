@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ecoprint — Botanical Textile Presentation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+        "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+
+  <header class="top-bar">
+    <span class="brand-tag">GEOGRAPHY PROJECT</span>
+    <nav class="slide-dots" aria-label="Section navigation">
+      <button class="dot active" data-target="slide-1" title="Title"></button>
+      <button class="dot" data-target="slide-2" title="Why Local Leaves"></button>
+      <button class="dot" data-target="slide-3" title="Leaf Specimens"></button>
+      <button class="dot" data-target="slide-4" title="Process Photos"></button>
+      <button class="dot" data-target="slide-5" title="Video Showcase"></button>
+      <button class="dot" data-target="slide-6" title="Ecosystem Benefits"></button>
+    </nav>
+    <span class="key-hint">Ge o gra pi</span>
+  </header>
+
+  <main id="slides-container">
+
+    <!-- SLIDE 1: HERO TITLE + BLENDER WINDOW WITH 3 INTERNAL MODEL SLIDES -->
+    <section id="slide-1" class="slide hero-slide">
+      <div class="hero-stage" id="hero-stage">
+
+        <!-- Title Side -->
+        <div class="hero-content">
+          <div class="eyebrow">Pewarnaan Alami &amp; Kerajinan Tekstil</div>
+          <h1>Ecoprint on<br><em>Celana Pendek</em></h1>
+          <p class="subtitle">
+            Mentransfer pigmen asli dan struktur tanin secara langsung dari dedaunan dan bunga ke atas kain, tanpa pewarna sintetis.
+          </p>
+          <div class="hero-actions">
+            <button id="toggle-blender-btn" class="btn-primary" aria-expanded="false">
+              <span class="btn-icon">◰</span>
+              <span id="btn-label">3D Models</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Blender Preview Window (Slides in from right, contains 3 switchable model slides) -->
+        <aside class="blender-window" id="blender-window" aria-hidden="true">
+          <div class="window-header">
+            <div class="window-controls">
+              <span class="win-dot close" id="close-blender-btn" title="Close preview"></span>
+              <span class="win-dot min"></span>
+              <span class="win-dot max"></span>
+            </div>
+            <span class="window-title" id="blender-file-label">Celana_Gagal.glb</span>
+            <span class="window-badge" id="blender-slide-counter">Model 1 / 3</span>
+          </div>
+
+          <div class="window-body" id="blender-canvas-container">
+            <div class="blender-overlay-hint">Drag to rotate • Scroll to zoom</div>
+          </div>
+
+          <!-- Internal Slide Switcher Bar inside the Blender Window -->
+          <div class="window-footer">
+            <div class="model-caption">
+              <strong id="blender-model-title">Celana Gagal :((</strong>
+              <span id="blender-model-desc">Modeled by Rido.</span>
+            </div>
+
+            <div class="window-slide-controls">
+              <button id="prev-model-btn" class="win-nav-btn" aria-label="Previous 3D model">←</button>
+              <div class="win-pills">
+                <button class="win-pill active" data-model-index="0">1</button>
+                <button class="win-pill" data-model-index="1">2</button>
+                <button class="win-pill" data-model-index="2">3</button>
+              </div>
+              <button id="next-model-btn" class="win-nav-btn" aria-label="Next 3D model">→</button>
+            </div>
+          </div>
+        </aside>
+
+      </div>
+    </section>
+
+    <!-- SLIDE 2: WHY LOCAL LEAVES FOR THE SHORTS -->
+    <section id="slide-2" class="slide">
+      <div class="slide-inner">
+        <div class="section-header reveal-up">
+          <span class="step-num">02 / Pemilihan Bahan</span>
+          <h2>Kenapa kami memilih dedaunan lokal untuk celana pendek</h2>
+        </div>
+
+        <div class="reasons-grid">
+          <article class="reason-card reveal-up" style="--delay: 0.1s">
+            <div class="card-tag">01. Pigment Density</div>
+            <h3>Kandungan Tanin Alami yang Tinggi</h3>
+            <p>
+              Tanaman tropis asli menghasilkan tanin dan flavonoid dalam jumlah melimpah sebagai perlindungan diri dari paparan sinar UV yang intens. Saat dikukus, senyawa-senyawa ini akan terikat secara permanen pada serat katun maupun linen.
+            </p>
+          </article>
+
+          <article class="reason-card reveal-up" style="--delay: 0.2s">
+            <div class="card-tag">02. Zero Supply Chain</div>
+            <h3>Dikumpulkan, Bukan Didatangkan</h3>
+            <p>
+              Pengumpulan daun yang dipangkas di sekitar lingkungan lokal menghilangkan emisi pengiriman dan membuktikan bahwa mode berkelanjutan dapat bergantung pada lingkungan sekitar.
+            </p>
+          </article>
+
+          <article class="reason-card reveal-up" style="--delay: 0.3s">
+            <div class="card-tag">03. Structural Silhouettes</div>
+            <h3>Struktur Bentuk yang Tegas</h3>
+            <p>
+              Spesies dedaunan lokal memiliki urat daun yang menonjol dan tepi yang bergerigi yang dapat mentransfer dengan bersih ke panel pakaian datar seperti celana pendek tanpa bocor menjadi bentuk yang kabur.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 3: NAMES OF THE LEAVES (PLACEHOLDERS) -->
+    <section id="slide-3" class="slide alt-bg">
+      <div class="slide-inner">
+        <div class="section-header reveal-up">
+          <span class="step-num">03 / Resep Ekoprint</span>
+          <h2>Daun-daun</h2>
+          <p class="section-desc">Daun apa saja yang digunakan dalam proses ekoprint</p>
+        </div>
+
+        <div class="specimen-list">
+          <div class="specimen-row reveal-up" style="--delay: 0.05s">
+            <div class="swatch" style="background: #3b5e4c;"></div>
+            <div class="specimen-name">
+              <strong>Daun Pepaya</strong>
+              <span><em>(Carica papaya)</em></span>
+            </div>
+            <div class="specimen-trait"></div>
+          </div>
+
+          <div class="specimen-row reveal-up" style="--delay: 0.12s">
+            <div class="swatch" style="background: #8f563b;"></div>
+            <div class="specimen-name">
+              <strong>Bunga Gerbera</strong>
+              <span><em>(Gerbera jamesonii)</em></span>
+            </div>
+            <div class="specimen-trait"></div>
+          </div>
+
+          <div class="specimen-row reveal-up" style="--delay: 0.19s">
+            <div class="swatch" style="background: #46698c;"></div>
+            <div class="specimen-name">
+              <strong>Bunga Telang</strong>
+              <span><em>(Tulipa gesneriana)</em></span>
+            </div>
+            <div class="specimen-trait"></div>
+          </div>
+
+          <div class="specimen-row reveal-up" style="--delay: 0.26s">
+            <div class="swatch" style="background: #b58d3d;"></div>
+            <div class="specimen-name">
+              <strong>Daun Mangga</strong>
+              <span><em>(Mangifera indica)</em></span>
+            </div>
+            <div class="specimen-trait"></div>
+          </div>
+          <div class="specimen-row reveal-up" style="--delay: 0.33s">
+
+          <div class="swatch" style="background: #5c7a56;"></div>
+            <div class="specimen-name">
+              <strong>Daun Pakis</strong>
+              <span><em>(Pteridium aquilinum)</em></span>
+            </div>
+            <div class="specimen-trait"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 4: PHOTO DOCUMENTATION SLIDER (8 PHOTOS) -->
+    <section id="slide-4" class="slide">
+      <div class="slide-inner">
+        <div class="section-header reveal-up">
+          <span class="step-num">04 / Documentation</span>
+          <h2>Album foto </h2>
+        </div>
+
+        <div class="gallery-wrapper reveal-up" style="--delay: 0.15s">
+          <div class="gallery-main">
+            <img id="gallery-img" src="anuan rido.jpeg" alt="Ecoprint process step" />
+            <div class="gallery-caption-bar">
+              <div>
+                <span id="photo-counter" class="photo-step">Photo 01 / 08</span>
+                <h3 id="photo-title">Bikinan Rido</h3>
+                <p id="photo-desc">Promosi ide rido, Karakternya make celana ekoprin</p>
+              </div>
+              <div class="gallery-controls">
+                <button id="prev-photo" class="nav-btn" aria-label="Previous photo">←</button>
+                <button id="next-photo" class="nav-btn" aria-label="Next photo">→</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="gallery-thumbs" id="gallery-thumbs"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 5: VIDEO SLIDE -->
+    <section id="slide-5" class="slide alt-bg">
+      <div class="slide-inner">
+        <div class="section-header reveal-up">
+          <span class="step-num">05 / Video Showcase</span>
+          <h2>Project Video Documentation</h2>
+          <p class="section-desc">Video proses pembuatan ecoprint</p>
+        </div>
+
+        <div class="video-card reveal-up" style="--delay: 0.15s">
+          <iframe
+            src="https://www.youtube.com/embed/D520-z7mLJk"
+            title="Ecoprint Process & Results"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen>
+          </iframe>
+          <div class="video-meta">
+            <div>
+              <h3>Ecoprint Process &amp; Results</h3>
+              <p>Belakang Layar pembuatan layar</p>
+            </div>
+            <span class="video-file-badge">Peak-Editing.mp4</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 6: BENEFITS OF FLORA FOR THE ECOSYSTEM -->
+    <section id="slide-6" class="slide">
+      <div class="slide-inner">
+        <div class="section-header reveal-up">
+          <span class="step-num">06 / Ecological Context</span>
+          <h2>Mengapa Menjaga Flora Lokal Penting</h2>
+          <p class="section-desc">Ecoprint bergantung pada keanekaragaman hayati yang sehat—memberi kembali berarti memahami apa yang tanaman lakukan untuk lingkungan kita.</p>
+        </div>
+
+        <div class="eco-layout">
+          <div class="eco-highlight reveal-up" style="--delay: 0.1s">
+            <span class="big-stat">CO₂ → O₂</span>
+            <h3>Microclimate &amp; Carbon Sink</h3>
+            <p>
+              Pohon dan semak lokal menyerap karbon dari atmosfer, mendinginkan fenomena pulau panas perkotaan melalui transpirasi, serta menyaring partikel di udara di kawasan permukiman yang padat.
+          </div>
+
+          <div class="eco-list">
+            <div class="eco-item reveal-up" style="--delay: 0.18s">
+              <h4>Oksigen &amp; Karbon dioksida</h4>
+              <p>Menghasilkan oksigen dan menyerap karbon: Melalui fotosintesis, tumbuhan menyerap karbon dioksida, melepaskan oksigen, serta menyaring polutan dan debu udara.</p>
+            </div>
+            <div class="eco-item reveal-up" style="--delay: 0.25s">
+              <h4>Sumber Pangan &amp; Rantai Makanan</h4>
+              <p>Menjadi dasar rantai makanan: Tumbuhan menyediakan energi dan makanan bagi herbivora, yang kemudian menjadi sumber energi bagi karnivora dan pengurai</p>
+            </div>
+            <div class="eco-item reveal-up" style="--delay: 0.32s">
+              <h4>Mencegah bencana alam</h4>
+              <p>Mencegah erosi dan menjaga kesuburan tanah: Akar tumbuhan mengikat partikel tanah agar tidak mudah terkikis hujan atau angin, sementara serasah daun menambah bahan organik tanah.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="app.js"></script>
+  <script type="module" src="blender-viewer.js"></script>
+  <script type="module" src="three-bg.js"></script>
+</body>
+</html>
